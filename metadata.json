@@ -1,0 +1,7 @@
+{
+  "name": "Farhan Party ",
+  "description": "A social discovery application interface featuring popular content, rankings, and user posts in a visually rich, engaging layout.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
